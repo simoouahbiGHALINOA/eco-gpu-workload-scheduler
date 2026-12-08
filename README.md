@@ -1,5 +1,7 @@
-# Rishab Kumar
+# ECO-SYS GPU Workload Scheduler
 
-![ Rishab Kumar ](https://github.com/rishabkumar7.png?size=200)
+**Domain:** Compute and acceleration
 
-GitHub profile: https://github.com/rishabkumar7
+**Project concept:** Explore workload placement, performance telemetry, capacity planning, and CPU/GPU resource orchestration.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
